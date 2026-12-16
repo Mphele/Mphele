@@ -81,8 +81,6 @@ func main() {
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-192%20hrs%2018%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-117%20hrs%2038%20mins-blue?style=flat)
-
 **I'm an Early 🐤** 
 
 ```text
@@ -126,28 +124,6 @@ files-mentioned-by-the-us1 hr 22 mins        ███████░░░░�
 Limi                     55 mins             █████░░░░░░░░░░░░░░░░░░░░   19.64 % 
 SpeechToText             22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.90 % 
 LimiUI                   20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.16 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 1 hr 44 mins (36.88%)
-
-✍️ 3 lines written by AI, 96 lines written by hand (3.03% AI-written)
-
-🔤 356,777 Input Tokens, 9,035 Output Tokens
-
-💵 $1.12 Estimated AI Cost This Week
-
-🧠 4 AI Sessions, 31 AI Prompts
-
-GPT                      3 lines             █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 3.03% of written lines came from AI
-📄 Detailed Prompter — average 824 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🔍 Hands-On Reviewer — 98.87% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
