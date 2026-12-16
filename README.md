@@ -79,7 +79,9 @@ func main() {
 <div align="center">
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-191%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-192%20hrs%2018%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-117%20hrs%2038%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -106,23 +108,46 @@ Sunday                   338 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   1 hr 51 mins        ███████████████░░░░░░░░░░   59.54 % 
-Markdown                 44 mins             ██████░░░░░░░░░░░░░░░░░░░   23.82 % 
-JavaScript               20 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
-Bash                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.35 % 
-HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
+Python                   1 hr 45 mins        █████████░░░░░░░░░░░░░░░░   37.02 % 
+Other                    1 hr 23 mins        ███████░░░░░░░░░░░░░░░░░░   29.54 % 
+Markdown                 1 hr 13 mins        ██████░░░░░░░░░░░░░░░░░░░   25.98 % 
+JavaScript               20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.16 % 
+HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 5 mins        █████████████████████████   98.64 % 
-Copilot CLI              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
-Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
+VS Code                  4 hrs 3 mins        █████████████████████░░░░   85.88 % 
+Codex Vscode             37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.22 % 
+Copilot CLI              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
+Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
 
 🐱‍💻 Projects: 
-capstone-project         1 hr 30 mins        ████████████░░░░░░░░░░░░░   48.07 % 
-Limi                     1 hr 13 mins        ██████████░░░░░░░░░░░░░░░   39.33 % 
-LimiUI                   20 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
-securedev-blog-static-and2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
-SpeechToText             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
+capstone-project         1 hr 30 mins        ████████░░░░░░░░░░░░░░░░░   31.77 % 
+files-mentioned-by-the-us1 hr 22 mins        ███████░░░░░░░░░░░░░░░░░░   29.18 % 
+Limi                     55 mins             █████░░░░░░░░░░░░░░░░░░░░   19.64 % 
+SpeechToText             22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.90 % 
+LimiUI                   20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.16 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 1 hr 44 mins (36.88%)
+
+✍️ 3 lines written by AI, 96 lines written by hand (3.03% AI-written)
+
+🔤 356,777 Input Tokens, 9,035 Output Tokens
+
+💵 $1.12 Estimated AI Cost This Week
+
+🧠 4 AI Sessions, 31 AI Prompts
+
+GPT                      3 lines             █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 3.03% of written lines came from AI
+📄 Detailed Prompter — average 824 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🔍 Hands-On Reviewer — 98.87% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -138,7 +163,7 @@ CSS                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 15/12/2026 21:13:05 UTC
+ Last Updated on 16/12/2026 11:30:00 UTC
 <!--END_SECTION:waka-->
 </div>
 
