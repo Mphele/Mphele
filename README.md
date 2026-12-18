@@ -81,6 +81,8 @@ func main() {
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-193%20hrs%2029%20mins-blue?style=flat)
 
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-117%20hrs%2052%20mins-blue?style=flat)
+
 **I'm an Early 🐤** 
 
 ```text
@@ -106,25 +108,45 @@ Sunday                   338 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   1 hr 55 mins        ██████████░░░░░░░░░░░░░░░   41.56 % 
-Other                    1 hr 23 mins        ████████░░░░░░░░░░░░░░░░░   30.08 % 
-Markdown                 40 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
-Java                     37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.54 % 
-HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
+Other                    1 hr 23 mins        ███████████░░░░░░░░░░░░░░   45.08 % 
+Java                     37 mins             █████░░░░░░░░░░░░░░░░░░░░   20.30 % 
+Python                   33 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.86 % 
+Markdown                 31 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.77 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 14 mins       █████████████████░░░░░░░░   69.70 % 
-IntelliJ IDEA            43 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
-Codex Vscode             38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.92 % 
-Copilot CLI              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
-Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
+VS Code                  1 hr 44 mins        ██████████████░░░░░░░░░░░   55.79 % 
+IntelliJ IDEA            43 mins             ██████░░░░░░░░░░░░░░░░░░░   23.11 % 
+Codex Vscode             38 mins             █████░░░░░░░░░░░░░░░░░░░░   20.79 % 
+Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
 
 🐱‍💻 Projects: 
-capstone-project         1 hr 30 mins        ████████░░░░░░░░░░░░░░░░░   32.35 % 
-files-mentioned-by-the-us1 hr 22 mins        ███████░░░░░░░░░░░░░░░░░░   29.72 % 
-DSA-Practice             1 hr 3 mins         ██████░░░░░░░░░░░░░░░░░░░   22.90 % 
-SpeechToText             22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.04 % 
-c-users-mphel-documents-p15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
+files-mentioned-by-the-us1 hr 22 mins        ███████████░░░░░░░░░░░░░░   44.53 % 
+DSA-Practice             1 hr 3 mins         █████████░░░░░░░░░░░░░░░░   34.31 % 
+SpeechToText             22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.06 % 
+c-users-mphel-documents-p15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.56 % 
+files-mentioned-by-the-us1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 1 hr 55 mins (62.11%)
+
+✍️ 0 lines written by AI, 71 lines written by hand (0.0% AI-written)
+
+🔤 501,035 Input Tokens, 12,821 Output Tokens
+
+💵 $1.91 Estimated AI Cost This Week
+
+🧠 4 AI Sessions, 33 AI Prompts
+
+GPT                      1 lines             █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📄 Detailed Prompter — average 603 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🔍 Hands-On Reviewer — 98.92% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -140,7 +162,7 @@ CSS                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 05:19:44 UTC
+ Last Updated on 18/12/2026 04:46:35 UTC
 <!--END_SECTION:waka-->
 </div>
 
