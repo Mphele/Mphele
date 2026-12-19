@@ -81,6 +81,8 @@ func main() {
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-193%20hrs%2029%20mins-blue?style=flat)
 
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-117%20hrs%2052%20mins-blue?style=flat)
+
 **I'm an Early 🐤** 
 
 ```text
@@ -125,6 +127,28 @@ c-users-mphel-documents-p15 mins             ██░░░░░░░░░�
 files-mentioned-by-the-us1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
 ```
 
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 1 hr 55 mins (62.11%)
+
+✍️ 0 lines written by AI, 71 lines written by hand (0.0% AI-written)
+
+🔤 501,035 Input Tokens, 12,821 Output Tokens
+
+💵 $1.91 Estimated AI Cost This Week
+
+🧠 4 AI Sessions, 33 AI Prompts
+
+GPT                      1 lines             █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📄 Detailed Prompter — average 603 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🔍 Hands-On Reviewer — 98.92% of changed lines were hand-edited
+```
+
 **I Mostly Code in Python** 
 
 ```text
@@ -138,7 +162,7 @@ CSS                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 04:46:35 UTC
+ Last Updated on 19/12/2026 04:38:53 UTC
 <!--END_SECTION:waka-->
 </div>
 
