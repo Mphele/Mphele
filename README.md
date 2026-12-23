@@ -81,8 +81,6 @@ func main() {
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-193%20hrs%2029%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-117%20hrs%2052%20mins-blue?style=flat)
-
 **I'm an Early 🐤** 
 
 ```text
@@ -119,28 +117,6 @@ Codex Vscode             1 min               ░░░░░░░░░░░�
 🐱‍💻 Projects: 
 DSA-Practice             1 hr 3 mins         ██████████████████████░░░   89.93 % 
 c-users-mphel-documents-p7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 13 mins (18.89%)
-
-✍️ 0 lines written by AI, 67 lines written by hand (0.0% AI-written)
-
-🔤 179,992 Input Tokens, 3,786 Output Tokens
-
-💵 $0.80 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 3 AI Prompts
-
-GPT                      1 lines             █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 104 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 98.85% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
