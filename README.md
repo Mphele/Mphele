@@ -81,6 +81,8 @@ func main() {
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-193%20hrs%2029%20mins-blue?style=flat)
 
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-117%20hrs%2052%20mins-blue?style=flat)
+
 **I'm an Early 🐤** 
 
 ```text
@@ -106,17 +108,19 @@ Sunday                   338 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Java                     37 mins             █████████████░░░░░░░░░░░░   53.20 % 
-Python                   33 mins             ████████████░░░░░░░░░░░░░   46.80 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-IntelliJ IDEA            43 mins             ███████████████░░░░░░░░░░   60.75 % 
-VS Code                  26 mins             █████████░░░░░░░░░░░░░░░░   37.48 % 
-Codex Vscode             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-DSA-Practice             1 hr 3 mins         ██████████████████████░░░   89.93 % 
-c-users-mphel-documents-p7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
+No Activity Tracked This Week
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -132,7 +136,7 @@ CSS                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026 05:31:51 UTC
+ Last Updated on 24/12/2026 05:35:15 UTC
 <!--END_SECTION:waka-->
 </div>
 
